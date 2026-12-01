@@ -10,5 +10,4 @@ Esta carpeta contiene las bases de datos utilizadas para el desarrollo del anál
 - CSV (.csv)
 - SPSS (.sav)
 
-## Consideraciones
-Los datos deben estar organizados, verificados y preparados antes de realizar el análisis estadístico. Confirmar con el docente la fuente de la base y si puede compartirse públicamente.
+
